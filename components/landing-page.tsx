@@ -191,7 +191,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
       <section className="landing-hero">
         <div className="landing-hero-photo">
           <Image
-            src={`/photos/${turf ? "turf-design-concept-illustrative.png" : "outdoor-living-design-inspiration.webp"}`}
+            src={`/photos/${turf ? "turf-backyard-design-inspiration.webp" : "outdoor-living-design-inspiration.webp"}`}
             alt={
               turf
                 ? "Artificial turf design inspiration with a backyard lawn and paver edging"
