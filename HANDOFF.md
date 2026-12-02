@@ -13,9 +13,9 @@ The user authorized reading forwarded Ryan emails, implementing their website ch
 
 ## Verification and release
 
-Pending final release verification. Run lint, TypeScript, production build, chat regression tests, and existing lead/consent contract tests. The new tests cover upstream success, credit rejection, missing API key, fallback cooldown, request validation, rate limiting, and bounded service replies.
+VERIFIED: lint (zero warnings), TypeScript, clean production build, and all 12 chat/lead/consent tests pass. Local production-server browser checks pass at 375, 390, and 1440 pixels: Services cards contain matching icons/typography; mobile landing links appear under All services; no horizontal overflow; no caption/launcher overlap; chat visibly answers Ryan’s sod-pricing question. Evidence: docs/firsthand-implementation/ryan-email-update/local-checks.json and chat-mobile.png. The new tests cover upstream success, credit rejection, missing API key, fallback cooldown, request validation, rate limiting, and bounded service replies.
 
-Repository: /Users/JGrant 1/code/firsthand-website; GitHub scrubpayjay/firsthand-website. Current work branch codex/ryan-email-updates. Production main push deploys Vercel project prj_jsLxTw8PThxR1ZkL5584sj4QfAG9, team team_m5YDilrP62GNe0RgPUYi2e62. Production https://www.firsthandlawns.com.
+Repository: /Users/JGrant 1/code/firsthand-website; GitHub scrubpayjay/firsthand-website. PR #8 merged the work from codex/ryan-email-updates into main. UI source head da7e40484dccf90642a27346915d251aa86fe3b1. Production UI release: 6199d13f29f22b231bdbcb8163bf0c106db0c464; deployment dpl_46vGKESgZcbwcivP2Qkvreo8ysBg, READY, firsthand-website-9d6hwia9z-mindaro.vercel.app. Documentation-only follow-up records the evidence. Production main push deploys Vercel project prj_jsLxTw8PThxR1ZkL5584sj4QfAG9, team team_m5YDilrP62GNe0RgPUYi2e62. Production https://www.firsthandlawns.com.
 
 Pre-release rollback: main 6568324cd571e963db87dca076e3b86a0d02e697; deployment dpl_8BcSFW5r1bv6fn1JUp1Fe94BUDr9, firsthand-website-2chnqzi01-mindaro.vercel.app. Re-read actual Git/Vercel state before any rollback.
 
@@ -26,3 +26,9 @@ Pre-release rollback: main 6568324cd571e963db87dca076e3b86a0d02e697; deployment 
 - Genuine review excerpts, signed CRM delivery, durable idempotency, consent handling, and mobile Estimate / Call / Chat dock are preserved. No new test customer records are needed for these content/chat changes.
 - Prior mobile geometry and lead-delivery evidence remains under docs/firsthand-implementation; dated November 24 checks are historical, not current results.
 - Advertising-platform ingestion and Meta CAPI remain unverified. Unrelated legacy content/integrations are outside this update.
+
+## Production verification — December 2
+
+VERIFIED on https://www.firsthandlawns.com: Services, Turf, and Outdoor Living at 375, 390, and 1440 pixels pass the same browser checks as local. Both service cards show icons/matching typography; mobile links sit under All services. No overflow or caption/chat-button overlap. Ryan’s sod-pricing question receives a visible useful answer instead of a stream error. Production evidence: docs/firsthand-implementation/ryan-email-update/production-checks.json and chat-mobile-production.png. No error/fatal groups returned for the new deployment in the post-release runtime log query. The provider-unavailable warning is expected until credit is restored.
+
+All requested changes are delivered; no implementation or approval remains. Only this task’s local verification server on port 3230 was stopped. Main is the release branch; always inspect current Git and Vercel state when resuming. The API provider funding limitation above remains separate from the working FAQ fallback.

@@ -1,0 +1,80 @@
+{
+  "base": "http://localhost:3230",
+  "results": [
+    {
+      "width": 375,
+      "path": "/artificial-turf",
+      "overflow": false,
+      "overlap": 0,
+      "launcher": {
+        "x": 251.078125,
+        "y": 845.609375,
+        "width": 107.921875,
+        "height": 44
+      }
+    },
+    {
+      "width": 375,
+      "path": "/outdoor-living",
+      "overflow": false,
+      "overlap": 0,
+      "launcher": {
+        "x": 251.078125,
+        "y": 845.609375,
+        "width": 107.921875,
+        "height": 44
+      }
+    },
+    {
+      "chat": "pricing response visible; no stream error"
+    },
+    {
+      "width": 390,
+      "path": "/artificial-turf",
+      "overflow": false,
+      "overlap": 0,
+      "launcher": {
+        "x": 261.078125,
+        "y": 845.609375,
+        "width": 112.921875,
+        "height": 44
+      }
+    },
+    {
+      "width": 390,
+      "path": "/outdoor-living",
+      "overflow": false,
+      "overlap": 0,
+      "launcher": {
+        "x": 261.078125,
+        "y": 845.609375,
+        "width": 112.921875,
+        "height": 44
+      }
+    },
+    {
+      "width": 1440,
+      "path": "/artificial-turf",
+      "overflow": false,
+      "overlap": 0,
+      "launcher": {
+        "x": 20,
+        "y": 832,
+        "width": 157.3125,
+        "height": 48
+      }
+    },
+    {
+      "width": 1440,
+      "path": "/outdoor-living",
+      "overflow": false,
+      "overlap": 0,
+      "launcher": {
+        "x": 20,
+        "y": 832,
+        "width": 157.3125,
+        "height": 48
+      }
+    }
+  ]
+}
