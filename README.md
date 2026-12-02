@@ -90,3 +90,8 @@ Rollback to a known deployment through Vercel or a reviewed Git revert. The pre-
 ## Stack
 
 Next.js 16.2.6, React 19, TypeScript, Tailwind CSS 4, Inter/Playfair Display, React Hook Form, Zod, next-sitemap, and Vercel. Treat remaining `[RYAN: ...]`, placeholder integration settings, and financing-partner details elsewhere in the repository as items to audit against current business evidence; this landing-page release does not establish those unrelated claims.
+
+
+## Turf image text correction — December 2, 2026
+
+The user clarified that the baked-in bottom text also must be removed while keeping the turf image. The published gallery now uses `public/photos/turf-design-concept-v2.png`, edited with built-in image_gen. Prompt: remove only the dark green disclaimer lettering from the cream bottom strip; preserve both turf photographs, divider, composition, colors, and framing. The new versioned URL avoids serving the previously cached image. This supersedes earlier notes saying to keep the board unchanged. The gallery layout and existing design-inspiration caption remain unchanged.

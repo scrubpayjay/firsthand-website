@@ -32,3 +32,8 @@ Pre-release rollback: main 6568324cd571e963db87dca076e3b86a0d02e697; deployment 
 VERIFIED on https://www.firsthandlawns.com: Services, Turf, and Outdoor Living at 375, 390, and 1440 pixels pass the same browser checks as local. Both service cards show icons/matching typography; mobile links sit under All services. No overflow or caption/chat-button overlap. Ryan’s sod-pricing question receives a visible useful answer instead of a stream error. Production evidence: docs/firsthand-implementation/ryan-email-update/production-checks.json and chat-mobile-production.png. No error/fatal groups returned for the new deployment in the post-release runtime log query. The provider-unavailable warning is expected until credit is restored.
 
 All requested changes are delivered; no implementation or approval remains. Only this task’s local verification server on port 3230 was stopped. Main is the release branch; always inspect current Git and Vercel state when resuming. The API provider funding limitation above remains separate from the working FAQ fallback.
+
+
+## Turf image text correction — December 2, 2026
+
+The user clarified that the baked-in bottom text also must be removed while keeping the turf image. The published gallery now uses `public/photos/turf-design-concept-v2.png`, edited with built-in image_gen. Prompt: remove only the dark green disclaimer lettering from the cream bottom strip; preserve both turf photographs, divider, composition, colors, and framing. The new versioned URL avoids serving the previously cached image. This supersedes earlier notes saying to keep the board unchanged. The gallery layout and existing design-inspiration caption remain unchanged.

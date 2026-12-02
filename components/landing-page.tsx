@@ -316,7 +316,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             <p className="landing-eyebrow">ILLUSTRATIVE TURF DESIGN</p>
             <h2>Picture the possibilities.</h2>
             <Image
-              src="/photos/turf-design-concept-illustrative.png"
+              src="/photos/turf-design-concept-v2.png"
               alt="AI-generated illustrative turf concept showing an imagined backyard and a close-up of artificial grass beside pavers; not a completed Firsthand project"
               width={1672}
               height={941}
