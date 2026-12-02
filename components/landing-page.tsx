@@ -15,7 +15,6 @@ import {
   Sparkles,
 } from "lucide-react";
 import {
-  COMPANYCAM_GALLERIES,
   NAP,
   SITE_URL,
   SITE_NAME,
@@ -192,11 +191,11 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
       <section className="landing-hero">
         <div className="landing-hero-photo">
           <Image
-            src={`/photos/${turf ? "lawn-landscape-card-1.jpg" : "hardscape-ryan-1.jpg"}`}
+            src={`/photos/${turf ? "turf-backyard-design-inspiration.webp" : "outdoor-living-design-inspiration.webp"}`}
             alt={
               turf
-                ? "Firsthand backyard landscape with natural lawn, bamboo privacy hedge, and travertine walkway; landscape project, not artificial turf"
-                : "Completed Firsthand paver patio with topiary boxwoods and outdoor seating"
+                ? "Artificial turf design inspiration with a backyard lawn and paver edging"
+                : "Outdoor living design inspiration with a pergola, kitchen island, fire pit, and patio seating"
             }
             fill
             priority
@@ -274,14 +273,10 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             <a
               className="landing-photo-note"
               href={
-                turf
-                  ? COMPANYCAM_GALLERIES.lawnLandscape.url
-                  : COMPANYCAM_GALLERIES.hardscape.url
+                "#projects"
               }
-              target="_blank"
-              rel="noopener noreferrer"
             >
-              <span>FROM THE FIRSTHAND PROJECT ARCHIVE</span>
+              <span>DESIGN INSPIRATION</span>
               <strong>
                 {turf
                   ? "Thoughtful spaces. Everyday living."
@@ -289,8 +284,8 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
               </strong>
               <span>
                 {turf
-                  ? "Natural lawn shown · Landscape project"
-                  : "Paver patio · Central Florida"}
+                  ? "Artificial turf · Backyard possibilities"
+                  : "Patios · Kitchens · Outdoor gathering"}
                 <ArrowUpRight size={18} />
               </span>
             </a>
@@ -306,7 +301,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
               : "Complete transformations · Paver patios · Landscape design"}
           </a>
           <a href="#projects">
-            Explore our work <ArrowRight size={16} />
+            Explore design ideas <ArrowRight size={16} />
           </a>
         </div>
       </div>
@@ -338,80 +333,14 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             </figcaption>
           </figure>
         )}
-        <div className="landing-heading-row">
-          <Heading
-            eyebrow="A CLOSER LOOK"
-            title={
-              turf
-                ? "A foundation in beautiful outdoor spaces."
-                : "Real properties. Thoughtful transformations."
-            }
-            copy={
-              turf
-                ? "Explore Firsthand’s landscape work and discuss the right turf solution for your property. The photos below show landscape projects with natural grass, not artificial turf installations."
-                : "Authentic Firsthand landscape and hardscape projects, selected from our project archive."
-            }
-          />
-          <a
-            href={
-              turf
-                ? COMPANYCAM_GALLERIES.lawnLandscape.url
-                : COMPANYCAM_GALLERIES.hardscape.url
-            }
-            target="_blank"
-            rel="noopener noreferrer"
-            className="landing-text-link"
-          >
-            View project archive <ArrowUpRight size={17} />
-          </a>
-        </div>
-        <div className="landing-projects">
-          <figure className="landing-project-main">
-            <div>
-              <Image
-                src={`/photos/${turf ? "lawn-landscape-card-1.jpg" : "hardscape-ryan-1.jpg"}`}
-                alt={
-                  turf
-                    ? "Firsthand backyard landscape project with natural lawn and travertine walkway"
-                    : "Firsthand completed paver patio with landscaped edges"
-                }
-                fill
-                quality={60}
-                sizes="(min-width:768px) 60vw,100vw"
-                className="object-cover"
-              />
-            </div>
-            <figcaption>
-              <span>
-                {turf
-                  ? "Backyard landscape · Natural grass"
-                  : "Paver patio & outdoor gathering space"}
-              </span>
-              <span>FIRSTHAND PROJECT</span>
-            </figcaption>
+        {!turf && (
+          <figure className="landing-turf-concept" aria-labelledby="outdoor-design-caption">
+            <p className="landing-eyebrow">OUTDOOR LIVING DESIGN</p>
+            <h2>Make room for life outdoors.</h2>
+            <Image src="/photos/outdoor-living-design-inspiration.webp" alt="Outdoor living design inspiration combining a pergola lounge, built-in grill island, fire pit, and travertine patio" width={1672} height={941} quality={75} sizes="(min-width: 1280px) 1216px, 100vw" className="w-full h-auto" />
+            <figcaption id="outdoor-design-caption"><span>Design inspiration. Your layout, materials, and available features will be confirmed during your consultation.</span></figcaption>
           </figure>
-          <figure className="landing-project-side">
-            <div>
-              <Image
-                src="/photos/portfolio-before-after-1.jpg"
-                alt="Existing Firsthand property-cleanup before-and-after pair showing the same landscape around a paver driveway; not a turf installation"
-                fill
-                quality={60}
-                sizes="(min-width:768px) 35vw,100vw"
-                className="object-contain"
-              />
-            </div>
-            <figcaption>
-              <span>Before & after · Property cleanup</span>
-              <span>FIRSTHAND PROJECT</span>
-            </figcaption>
-          </figure>
-        </div>
-        <p className="landing-caption">
-          {turf
-            ? "Ask to see artificial turf installation examples during your consultation. Project-specific turf photography will be added once verified."
-            : "Before-and-after imagery shows an existing property-cleanup project. Project scope and materials vary by property."}
-        </p>
+        )}
       </section>
 
       <section className="landing-services-section" id="services">

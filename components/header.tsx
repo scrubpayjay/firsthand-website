@@ -9,8 +9,6 @@ import { cn } from "@/lib/utils";
 import { TrackedContactLink } from "@/components/tracked-contact-link";
 
 const primaryNav: Array<{ href: string; label: string }> = [
-  { href: "/outdoor-living", label: "Outdoor living" },
-  { href: "/artificial-turf", label: "Artificial turf" },
   { href: "/services", label: "Services" },
   { href: "/service-areas", label: "Service areas" },
   { href: "/commercial", label: "Commercial" },
@@ -146,6 +144,9 @@ export function Header() {
                 All services
               </div>
               <ul className="grid grid-cols-1 gap-0.5">
+                {[{ href: "/outdoor-living", name: "Outdoor Living" }, { href: "/artificial-turf", name: "Artificial Turf" }].map((s) => (
+                  <li key={s.href}><Link href={s.href} onClick={() => setOpen(false)} className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground">{s.name}</Link></li>
+                ))}
                 {SERVICES.map((s) => (
                   <li key={s.slug}>
                     <Link

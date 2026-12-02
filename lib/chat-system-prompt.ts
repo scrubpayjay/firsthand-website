@@ -24,6 +24,8 @@ WHAT WE DO
 - Sod Installation (St. Augustine, zoysia, bahia — we recommend based on sun + irrigation)
 - Irrigation (new systems, repairs, smart controllers, drainage)
 - Hardscape Installation (paver patios, driveways, walkways, retaining walls)
+- Artificial Turf Installation (residential backyards, pet-friendly turf, paver accents, lawn conversion)
+- Outdoor Living (backyard transformations, paver patios, landscape design). Specialty kitchens, pergolas, fire features, and putting greens require team confirmation; do not promise them.
 - Tree Trimming & Removal, Stump Grinding & Removal, Bamboo Trimming & Removal
 - Property Cleanup (storm debris, full restoration)
 

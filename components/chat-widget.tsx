@@ -129,6 +129,8 @@ export function ChatWidget({ initialOpen = false }: { initialOpen?: boolean }) {
       console.error("[chat] send failed", err);
       setStreamError("Couldn't reach the assistant. Try again, or call (407) 337-5191.");
     } finally {
+      // A failed connection must not leave an empty assistant turn in history.
+      setMessages((m) => m.filter((message) => message.content.trim()));
       setStreaming(false);
     }
   }
