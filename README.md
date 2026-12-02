@@ -18,7 +18,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 pnpm lint
 pnpm typecheck
-node --test scripts/landing-leads.test.cjs
+node --test scripts/landing-leads.test.cjs scripts/chat.test.cjs
 pnpm build
 pnpm start
 ```
@@ -47,7 +47,9 @@ pnpm start
 
 Unconfirmed pergolas/covered patios, kitchens, fire features, pool decks, and putting greens remain hidden from landing-page cards, forms, and structured data. Dr. Phillips, Winter Garden, Maitland, and Clermont remain excluded from the new landing-page coverage lists. Obtain business confirmation before changing these gates.
 
-The turf page includes `public/photos/turf-design-concept-illustrative.png`, a generated two-view concept board. Keep the image uncropped and retain its baked-in disclosure, visible HTML caption, and descriptive alt text: **AI-generated concept — not a Firsthand project.** It is design inspiration, not installation evidence. Authentic archive photographs are identified separately.
+The turf page uses the existing generated turf design board (`public/photos/turf-design-concept-illustrative.png`) in place of unrelated natural-lawn and cleanup photographs. The original board remains unchanged; the standalone caption line removed at the user’s request stays removed. Outdoor Living uses `public/photos/outdoor-living-design-inspiration.webp`, generated with the built-in image tool: a Central Florida patio with pergola lounge, grill island, fire pit, and tropical planting. Both pages present these as design inspiration. Specialty offerings remain subject to confirmation.
+
+Ryan’s November 24–29 website-change emails are addressed by placing both landing links within Services on desktop/mobile, matching their cards to the existing icon/typography grid, replacing unrelated gallery imagery, and adding chat outage handling. The chat API attempts Anthropic with a 12-second timeout and no automatic retries. If credentials are missing or the provider fails (including depleted credit), it returns bounded replies from `lib/chat-fallback.ts` and keeps estimate capture available. A per-instance 60-second cooldown limits repeated upstream failures. This fallback answers common published-information questions; open-ended AI answers still require a funded Anthropic account. No provider billing changes were made.
 
 Three short, attributed Google review excerpts were verified on the matching business profile on November 24, 2026. The former placeholder testimonials were removed. These reviews describe landscaping, not turf installations. The observed aggregate was 4.8 from 177 reviews; this is a dated snapshot, not a live feed. Verify directly on Google before refreshing it. Do not invent review dates or customer/project claims.
 

@@ -2,6 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { NextResponse, type NextRequest } from "next/server";
 
 import { chatRequestSchema } from "@/lib/chat-schema";
+import { chatFallbackReply } from "@/lib/chat-fallback";
 import { CHAT_SYSTEM_PROMPT } from "@/lib/chat-system-prompt";
 
 export const runtime = "nodejs";
@@ -42,13 +43,9 @@ function getIp(req: NextRequest): string {
   );
 }
 
-const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+let providerRetryAfter = 0;
 
 export async function POST(request: NextRequest): Promise<Response> {
-  if (!process.env.ANTHROPIC_API_KEY) {
-    return NextResponse.json({ error: "chat_unavailable" }, { status: 503 });
-  }
-
   const ip = getIp(request);
   if (!checkRateLimit(ip)) {
     return NextResponse.json({ error: "rate_limited" }, { status: 429 });
@@ -65,47 +62,34 @@ export async function POST(request: NextRequest): Promise<Response> {
     return NextResponse.json({ error: "invalid_input" }, { status: 422 });
   }
 
-  // cache_control on the system block tells Anthropic to cache the prompt
-  // server-side (5-minute TTL). After the first turn of any conversation
-  // the system prompt is served from cache at ~10% the input rate.
-  const stream = await client.messages.stream({
-    model: MODEL,
-    max_tokens: MAX_TOKENS,
-    system: [
-      {
-        type: "text",
-        text: CHAT_SYSTEM_PROMPT,
-        cache_control: { type: "ephemeral" },
-      },
-    ],
-    messages: parsed.data.messages,
-  });
+  const question = parsed.data.messages.findLast((m) => m.role === "user")?.content;
+  if (!question) return NextResponse.json({ error: "invalid_input" }, { status: 422 });
 
-  // Plain text/event-stream of token deltas. Lighter than the SDK's SSE
-  // helper and the client only needs to concatenate `data:` lines.
+  let answer = chatFallbackReply(question);
+  if (process.env.ANTHROPIC_API_KEY && Date.now() >= providerRetryAfter) {
+    try {
+      // Resolve upstream before sending headers so billing failures and timeouts
+      // can return a useful published-information answer, never a broken stream.
+      const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, timeout: 12_000, maxRetries: 0 });
+      const result = await client.messages.create({
+        model: MODEL,
+        max_tokens: MAX_TOKENS,
+        system: [{ type: "text", text: CHAT_SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
+        messages: parsed.data.messages,
+      });
+      const text = result.content.filter((block) => block.type === "text").map((block) => block.text).join("").trim();
+      if (text) answer = text;
+    } catch (error) {
+      providerRetryAfter = Date.now() + 60_000;
+      console.warn("[chat] provider unavailable; using published FAQ fallback", { status: error instanceof Anthropic.APIError ? error.status : "network" });
+    }
+  }
   const encoder = new TextEncoder();
   const readable = new ReadableStream({
-    async start(controller) {
-      try {
-        for await (const event of stream) {
-          if (
-            event.type === "content_block_delta" &&
-            event.delta.type === "text_delta"
-          ) {
-            controller.enqueue(
-              encoder.encode(`data: ${JSON.stringify({ text: event.delta.text })}\n\n`),
-            );
-          }
-        }
-        controller.enqueue(encoder.encode(`data: [DONE]\n\n`));
-      } catch (err) {
-        console.error("[chat] stream error:", err);
-        controller.enqueue(
-          encoder.encode(`data: ${JSON.stringify({ error: "stream_error" })}\n\n`),
-        );
-      } finally {
-        controller.close();
-      }
+    start(controller) {
+      controller.enqueue(encoder.encode(`data: ${JSON.stringify({ text: answer })}\n\n`));
+      controller.enqueue(encoder.encode("data: [DONE]\n\n"));
+      controller.close();
     },
   });
 

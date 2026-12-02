@@ -13,7 +13,7 @@ export const OUTDOOR_SERVICES: LandingService[] = [
   {
     title: "Custom Outdoor Living Spaces",
     copy: "A considered plan for the whole backyard. Bring hardscaping, entertaining areas, and landscape design together in one cohesive outdoor space.",
-    photo: "lawn-landscape-card-1.jpg",
+    photo: "outdoor-living-design-inspiration.webp",
     confirmed: true,
   },
   {

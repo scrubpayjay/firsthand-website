@@ -12,6 +12,7 @@ import {
   Scissors,
   Leaf,
   Flower2,
+  Armchair,
 } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { CtaSection } from "@/components/cta-section";
@@ -53,20 +54,28 @@ export default function ServicesIndexPage() {
             One crew. The whole yard.
           </h1>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            We run every service in-house — mowing, design, sod, irrigation,
+            We coordinate your outdoor project — mowing, design, sod, irrigation,
             mulch, seasonal cleanups, hardscape, and tree work — across Winter
-            Park, Windermere, Bay Hill, College Park, and Orlando. That means no
-            handoffs between contractors when something needs a fix.
+            Park, Windermere, Bay Hill, College Park, and Orlando. You have one team to contact when something needs a fix.
           </p>
         </div>
       </section>
 
       <section className="container-wide pb-16 lg:pb-20">
-        <div className="grid sm:grid-cols-2 gap-5 mb-8">
-          <Link href="/outdoor-living" className="rounded-xl border border-border bg-card p-6 hover:border-primary"><h2 className="text-2xl">Outdoor Living</h2><p className="mt-2 text-muted-foreground">Backyard transformations, paver patios, and landscape installation.</p></Link>
-          <Link href="/artificial-turf" className="rounded-xl border border-border bg-card p-6 hover:border-primary"><h2 className="text-2xl">Artificial Turf</h2><p className="mt-2 text-muted-foreground">Residential, backyard, and pet-friendly turf installation.</p></Link>
-        </div>
         <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {[
+            { slug: "outdoor-living", name: "Outdoor Living", description: "Backyard transformations, paver patios, and outdoor entertaining spaces.", Icon: Armchair },
+            { slug: "artificial-turf", name: "Artificial Turf", description: "Residential, backyard, and pet-friendly artificial turf installation.", Icon: Sprout },
+          ].map(({ slug, name, description, Icon }) => (
+            <li key={slug}>
+              <Link href={`/${slug}`} className="group flex flex-col h-full rounded-xl border border-border bg-card p-6 hover:border-primary/40 hover:shadow-card-hover transition-all">
+                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-primary/10 text-primary mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors"><Icon className="h-5 w-5" strokeWidth={1.8} /></span>
+                <h2 className="font-display text-xl font-semibold tracking-tight mb-2">{name}</h2>
+                <p className="text-sm text-muted-foreground leading-relaxed flex-1">{description}</p>
+                <div className="mt-5 pt-4 border-t border-border flex items-center justify-between text-xs"><span className="text-muted-foreground">Customized estimate</span><span className="inline-flex items-center gap-1 font-semibold text-primary">Details<ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" /></span></div>
+              </Link>
+            </li>
+          ))}
           {SERVICE_PAGES.map((s) => {
             const Icon = ICONS[s.slug] ?? Sprout;
             return (
