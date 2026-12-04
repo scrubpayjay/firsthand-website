@@ -95,3 +95,8 @@ Next.js 16.2.6, React 19, TypeScript, Tailwind CSS 4, Inter/Playfair Display, Re
 ## Turf image text correction — December 2, 2026
 
 The user clarified that the baked-in bottom text also must be removed while keeping the turf image. The published gallery now uses `public/photos/turf-design-concept-v2.png`, edited with built-in image_gen. Prompt: remove only the dark green disclaimer lettering from the cream bottom strip; preserve both turf photographs, divider, composition, colors, and framing. The new versioned URL avoids serving the previously cached image. This supersedes earlier notes saying to keep the board unchanged. The gallery layout and existing design-inspiration caption remain unchanged.
+
+
+## CallRail — December 4, 2026
+
+Added the supplied company snippet sitewide through the shared consent component: `https://cdn.callrail.com/companies/974820968/9995166d913f6ccfa33f/12/swap.js`. Next Script loads it once after consent is granted, including returning accepted visitors. Refusal or withdrawal keeps it unloaded on the next page load, matching existing marketing-tag behavior. No phone configuration, tracking pools, or CallRail account settings were changed. Actual attribution depends on the account’s configured swap targets and tracking numbers.

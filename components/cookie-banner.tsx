@@ -33,8 +33,8 @@ const getSnapshot = (): StoredConsent => {
 const getServerSnapshot = (): StoredConsent => null;
 
 /**
- * Cookie consent banner. Gates Meta Pixel + Tidio chat behind explicit user
- * consent. Decline only fires PageView (no advertising/profiling pixels).
+ * Cookie consent banner. Gates GTM, CallRail, and configured Tidio chat
+ * behind explicit user consent.
  * Stores choice in localStorage so we don't nag returning visitors.
  *
  * Reads consent via useSyncExternalStore so localStorage stays the source of
@@ -97,6 +97,15 @@ export function CookieBanner({ tidioKey }: CookieBannerProps) {
         j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);
         })(window,document,'script','dataLayer','GTM-5T6BXSR7');
       `}}/>}
+
+      {accepted && (
+        <Script
+          id="firsthand-callrail"
+          type="text/javascript"
+          src="https://cdn.callrail.com/companies/974820968/9995166d913f6ccfa33f/12/swap.js"
+          strategy="afterInteractive"
+        />
+      )}
 
       {/* Tidio — only fires after consent AND once real public key is configured.
           See README for full Tidio account setup checklist (greeting, quick replies, hours). */}
