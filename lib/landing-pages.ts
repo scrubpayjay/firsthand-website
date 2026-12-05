@@ -6,6 +6,8 @@ export type LandingService = {
   title: string;
   copy: string;
   photo?: string;
+  photoAlt?: string;
+  href?: string;
   confirmed: boolean;
 };
 // Specialty scope stays out of public copy and form options until the owner confirms it.
@@ -14,12 +16,14 @@ export const OUTDOOR_SERVICES: LandingService[] = [
     title: "Custom Outdoor Living Spaces",
     copy: "A considered plan for the whole backyard. Bring hardscaping, entertaining areas, and landscape design together in one cohesive outdoor space.",
     photo: "outdoor-living-design-inspiration.webp",
+    photoAlt: "Outdoor living design inspiration with a patio, pergola lounge, and outdoor cooking area",
     confirmed: true,
   },
   {
     title: "Paver Patios & Hardscaping",
     copy: "Create room to gather with paver patios, travertine, walkways, retaining walls, and decorative stonework.",
     photo: "hardscape-ryan-1.jpg",
+    href: "/services/hardscape-installation",
     confirmed: true,
   },
   {
@@ -42,6 +46,7 @@ export const OUTDOOR_SERVICES: LandingService[] = [
     title: "Landscape Design & Installation",
     copy: "Finish your space with tropical plantings, privacy hedges, decorative rock, mulch, sod, and a landscape plan tailored to your property.",
     photo: "landscape-ryan-2.jpg",
+    href: "/services/landscape-design",
     confirmed: true,
   },
   {
@@ -158,7 +163,7 @@ export function landingMetadata(kind: LandingKind): Metadata {
   const turf = kind === "artificial-turf";
   const title = turf
     ? "Artificial Turf Installation in Orlando, FL"
-    : "Outdoor Living & Backyard Transformations in Orlando";
+    : "Outdoor Living Design & Installation in Orlando, FL";
   const description = turf
     ? "Residential, backyard, and pet-friendly artificial turf installation in Orlando. Explore preparation, drainage, maintenance, and a free property-specific estimate."
     : "Custom outdoor living design and installation in Orlando. Plan your backyard transformation with paver patios, hardscaping, and landscape installation. Free estimates.";

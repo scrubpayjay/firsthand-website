@@ -148,6 +148,30 @@ test("estimate validation, delivery, attribution, and duplicate contract", async
         );
       },
     );
+    await t.test("outdoor multi-project details, budgets, and scope gates", async () => {
+      const inquiry = { ...valid, landingPage: "outdoor-living", projectType: undefined,
+        projectTypes: ["Paver Patios & Hardscaping", "Landscape Design & Installation"],
+        projectDescription: "Patio dining area and privacy planting", budget: "$100,000+", startDate: "1–3 months" };
+      assert.equal((await POST(request(inquiry))).status, 200);
+      const sent = payloads.at(-1);
+      assert.deepEqual(sent.services, [...inquiry.projectTypes].sort());
+      assert.match(sent.message, /Project description: Patio dining area and privacy planting/);
+      assert.match(sent.message, /Estimated budget: \$100,000\+/);
+      assert.equal((await POST(request({ ...inquiry, projectTypes: [...inquiry.projectTypes].reverse() }))).status, 200);
+      assert.equal(payloads.at(-1).idempotency_key, sent.idempotency_key);
+      assert.equal((await POST(request({ ...inquiry, projectDescription: "Different project scope" }))).status, 200);
+      assert.notEqual(payloads.at(-1).idempotency_key, sent.idempotency_key);
+      assert.equal((await POST(request({ ...inquiry, budget: "$50,000–$100,000" }))).status, 200);
+      const count = payloads.length;
+      for (const change of [
+        { projectTypes: [] },
+        { projectTypes: ["Outdoor Kitchens & Entertainment Areas"] },
+        { projectTypes: ["Pergolas & Covered Patios"] },
+        { projectDescription: "x".repeat(2001) },
+        { projectType: "Custom Backyard Putting Greens" },
+      ]) assert.equal((await POST(request({ ...inquiry, ...change }))).status, 400);
+      assert.equal(payloads.length, count, "invalid scope never reaches CRM");
+    });
     await t.test(
       "backend errors, pending rows, malformed acceptance never show success",
       async () => {

@@ -19,7 +19,9 @@ export const landingLeadSchema = z
         );
       }, "Enter a US phone number"),
     zip: z.string().regex(/^\d{5}(?:-\d{4})?$/),
-    projectType: z.string().max(100),
+    projectType: z.string().max(100).optional(),
+    projectTypes: z.array(z.string().max(100)).min(1).max(8).optional(),
+    projectDescription: z.string().trim().max(2000).optional(),
     squareFootage: z
       .string()
       .max(8)
@@ -31,6 +33,8 @@ export const landingLeadSchema = z
         "$10,000–$25,000",
         "$25,000–$50,000",
         "$50,000+",
+        "$50,000–$100,000",
+        "$100,000+",
         "Help me plan",
       ])
       .optional(),
@@ -50,12 +54,13 @@ export const landingLeadSchema = z
       .default({}),
   })
   .superRefine((v, ctx) => {
-    if (!landingServices(v.landingPage).some((s) => s.title === v.projectType))
-      ctx.addIssue({
-        code: "custom",
-        path: ["projectType"],
-        message: "Choose a project type",
-      });
+    const selected = v.projectTypes ?? (v.projectType ? [v.projectType] : []);
+    const allowed = landingServices(v.landingPage).map((s) => s.title);
+    if (!selected.length || selected.some((title) => !allowed.includes(title)) ||
+      (v.landingPage === "artificial-turf" && selected.length !== 1) ||
+      (v.projectType && !selected.includes(v.projectType))) {
+      ctx.addIssue({ code: "custom", path: ["projectType"], message: "Choose an available project type" });
+    }
     if (
       v.landingPage === "artificial-turf" &&
       (!v.squareFootage || Number(v.squareFootage) < 1)
@@ -71,4 +76,9 @@ export const landingLeadSchema = z
         path: ["budget"],
         message: "Choose budget and timing",
       });
-  });
+  })
+  .transform((v) => ({
+    ...v,
+    projectType: v.projectTypes?.[0] ?? v.projectType!,
+    projectTypes: [...new Set(v.projectTypes ?? [v.projectType!])].sort(),
+  }));

@@ -57,8 +57,9 @@ export async function POST(request: Request) {
   const message = [
     "Website estimate request",
     `Landing page: /${data.landingPage}`,
-    `Project: ${data.projectType}`,
+    `Project: ${data.projectTypes.join("; ")}`,
     `ZIP: ${data.zip}`,
+    data.projectDescription ? `Project description: ${data.projectDescription}` : "",
     data.squareFootage
       ? `Approximate square footage: ${data.squareFootage}`
       : "",
@@ -77,11 +78,12 @@ export async function POST(request: Request) {
     data.phone.replace(/\D/g, ""),
     data.zip,
     data.landingPage,
-    data.projectType,
+    data.projectTypes.join("|"),
     data.squareFootage,
     data.budget,
     data.startDate,
     Math.floor(now / 86400000),
+    ...(data.projectDescription ? [data.projectDescription] : []),
   ].join("|");
   const key = "estimate-" + createHash("sha256").update(identity).digest("hex");
   const body = JSON.stringify({
@@ -89,7 +91,7 @@ export async function POST(request: Request) {
     name: data.name,
     email: data.email,
     phone: data.phone,
-    services: [data.projectType],
+    services: data.projectTypes,
     message,
     source_address: { zip: data.zip, state: "FL" },
     sms_consent: false,

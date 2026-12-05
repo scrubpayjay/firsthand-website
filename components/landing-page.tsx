@@ -224,15 +224,14 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
                   </>
                 ) : (
                   <>
-                    Transform Your Backyard Into a{" "}
-                    <em>Luxury Outdoor Living Space</em>
+                    Custom Outdoor Living Design &amp; Installation <em>in Orlando, FL</em>
                   </>
                 )}
               </h1>
               <p className="landing-hero-subtitle">
                 {turf
                   ? "Transform your lawn into a beautiful, low-maintenance outdoor space with professionally installed artificial grass."
-                  : "Custom Outdoor Living Design & Installation in Orlando, FL"}
+                  : "Transform your backyard into a space for relaxing, gathering, and everyday living."}
               </p>
               <p className="landing-hero-description">
                 {turf
@@ -285,7 +284,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
               <span>
                 {turf
                   ? "Artificial turf · Backyard possibilities"
-                  : "Patios · Kitchens · Outdoor gathering"}
+                  : "Patios · Landscapes · Outdoor gathering"}
                 <ArrowUpRight size={18} />
               </span>
             </a>
@@ -352,7 +351,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             title={
               turf
                 ? "Your space. Your kind of green."
-                : "One backyard. Endless ways to enjoy it."
+                : "Outdoor Living Design & Installation Services"
             }
             copy={
               turf
@@ -367,7 +366,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
                   <div className="landing-service-photo">
                     <Image
                       src={`/photos/${s.photo}`}
-                      alt={`Firsthand project: ${s.title}`}
+                      alt={s.photoAlt ?? `Firsthand project: ${s.title}`}
                       fill
                       quality={60}
                       sizes="(min-width:1024px) 30vw,(min-width:768px) 45vw,100vw"
@@ -391,6 +390,11 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
                   >
                     Let’s plan your project <ArrowUpRight size={16} />
                   </LandingLink>
+                  {s.href && (
+                    <Link href={s.href} className="landing-text-link mt-3">
+                      Explore {s.title.toLowerCase()} <ArrowRight size={16} />
+                    </Link>
+                  )}
                 </div>
               </div>
             ))}
@@ -402,7 +406,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
         <div>
           <Heading
             eyebrow="WHY FIRSTHAND"
-            title="Good outdoor spaces start with listening."
+            title={turf ? "Good outdoor spaces start with listening." : "Why Choose Firsthand for Your Outdoor Living Project?"}
             copy="Your project starts with a conversation about the property and the way you want to use it. We turn those priorities into a clear installation plan."
           />
           <LandingLink
@@ -488,7 +492,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             title={
               turf
                 ? "A better lawn starts below the surface."
-                : "Your vision, brought to life step by step."
+                : "Our Outdoor Living Design & Installation Process"
             }
           />
           <div className="landing-process-grid">
@@ -506,11 +510,12 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
       <section className="landing-section container-wide landing-reviews">
         <div>
           <p className="landing-eyebrow">HEAR FROM HOMEOWNERS</p>
-          <h2>Get to know Firsthand.</h2>
+          <h2>{turf ? "Get to know Firsthand." : "What Homeowners Say About Firsthand"}</h2>
           <p>
             Short excerpts from real Google reviews, verified November 24, 2026.
-            These describe Firsthand’s landscaping services, not artificial turf
-            installations.
+            {turf
+              ? " These describe Firsthand’s landscaping services, not artificial turf installations."
+              : " Homeowners share their experiences with Firsthand’s landscaping team."}
           </p>
         </div>
         <a
@@ -545,7 +550,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
         <div className="container-wide landing-section">
           <Heading
             eyebrow="LOCAL SPACES. LOCAL KNOWLEDGE."
-            title="Orlando & surrounding communities."
+            title={turf ? "Orlando & surrounding communities." : "Outdoor Living Services in Orlando & Nearby Communities"}
             copy="Planning an outdoor upgrade in Central Florida? Share your ZIP code so we can confirm availability for your property."
           />
           <div className="landing-area-list">
@@ -569,7 +574,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
           title={
             turf
               ? "Your artificial turf questions, answered."
-              : "A little clarity for your next big idea."
+              : "Frequently Asked Questions About Outdoor Living"
           }
         />
         <div>
@@ -592,7 +597,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             <h2>
               {turf
                 ? "Your greener backyard starts here."
-                : "Your favorite room could be outside."}
+                : "Request Your Free Outdoor Living Estimate"}
             </h2>
             <p>
               Tell us a little about your property and what you have in mind.
@@ -617,6 +622,9 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
                   : "Artificial turf installation"}
                 <ArrowRight size={17} />
               </Link>
+              {!turf && <Link href="/services/hardscape-installation">
+                Paver patios & hardscaping <ArrowRight size={17} />
+              </Link>}
               <Link href="/services/landscape-design">
                 Landscape design & installation
                 <ArrowRight size={17} />
