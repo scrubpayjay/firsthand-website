@@ -565,7 +565,8 @@
   min-width: 0;
 }
 .estimate-fields input,
-.estimate-fields select {
+.estimate-fields select,
+.estimate-fields textarea {
   display: block;
   border: 1px solid #c6cebd;
   background: #fff;
@@ -580,7 +581,8 @@
   outline-offset: 3px;
 }
 .estimate-fields input:focus,
-.estimate-fields select:focus {
+.estimate-fields select:focus,
+.estimate-fields textarea:focus {
   outline: 2px solid #5e842c;
 }
 .estimate-fields small {
@@ -984,3 +986,9 @@
   color: #5b6258;
   font-size: 0.78rem;
 }
+
+.estimate-project-types { border: 0; padding: 0; min-width: 0; }
+.estimate-project-types legend { font-weight: 600; margin-bottom: .4rem; }
+.estimate-fields .estimate-project-types label { display: flex; align-items: flex-start; gap: .65rem; margin-top: .65rem; min-height: 44px; }
+.estimate-fields .estimate-project-types input[type="checkbox"] { width: 1.1rem; height: 1.1rem; min-height: 0; margin-top: .15rem; flex-shrink: 0; accent-color: var(--primary); }
+.estimate-fields textarea { resize: vertical; min-height: 7rem; }

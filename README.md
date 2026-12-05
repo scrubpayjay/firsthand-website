@@ -100,3 +100,10 @@ The user clarified that the baked-in bottom text also must be removed while keep
 ## CallRail — December 4, 2026
 
 Added the supplied company snippet sitewide through the shared consent component: `https://cdn.callrail.com/companies/974820968/9995166d913f6ccfa33f/12/swap.js`. Next Script loads it once after consent is granted, including returning accepted visitors. Refusal or withdrawal keeps it unloaded on the next page load, matching existing marketing-tag behavior. No phone configuration, tracking pools, or CallRail account settings were changed. Actual attribution depends on the account’s configured swap targets and tracking numbers.
+
+
+## Outdoor living first-round improvements — December 5, 2026
+
+The outdoor route uses a descriptive Orlando design/install H1, clearer section headings and metadata, contextual links to existing hardscape/landscape services, and corrected review/image descriptions. The estimate form accepts multiple confirmed project interests, optional project notes (2,000 characters), and separate $50k–$100k / $100k+ budget choices. Server validation checks every selected service; the signed CRM payload carries all selections plus notes. Older single-project payloads remain supported, including the previous $50k+ value. Duplicate keys normalize selection order and account for changed project notes. Analytics contains no project notes or contact data.
+
+Unconfirmed specialties and expanded landing coverage remain hidden; no new specialty routes or indicative prices were published. Existing consent, CallRail, real review excerpts, and turf image text removal are preserved.

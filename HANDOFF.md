@@ -44,3 +44,14 @@ The user clarified that the baked-in bottom text also must be removed while keep
 Added the supplied company snippet sitewide through the shared consent component: `https://cdn.callrail.com/companies/974820968/9995166d913f6ccfa33f/12/swap.js`. Next Script loads it once after consent is granted, including returning accepted visitors. Refusal or withdrawal keeps it unloaded on the next page load, matching existing marketing-tag behavior. No phone configuration, tracking pools, or CallRail account settings were changed. Actual attribution depends on the account’s configured swap targets and tracking numbers.
 
 CallRail validation: lint, TypeScript, and production build pass. Browser checks on a local production server confirmed zero requests before consent/after refusal, HTTP 200 after acceptance, a single script across client navigation, loading for returning accepted visitors, and no script after withdrawal/reload. Pre-release rollback is 0c6ed4a / dpl_Fyp9Cq62rbkiM78a6aJBw9kPq4ra.
+
+
+## Outdoor first-round release — December 5, 2026
+
+Authorized: deploy the first-round audit fixes while retaining hidden unconfirmed services/expanded coverage. Changes: outdoor H1/title and descriptive section headings, correct outdoor review text, accurate inspiration-image alt text, contextual existing-service links; remove the kitchen teaser from the hero note. No new service/area claims or prices.
+
+Outdoor estimates now select multiple confirmed services and collect optional project notes, with separate $50k–$100k / $100k+ budgets. UI, Zod validation, signed CRM services/message mapping, and normalized deduplication were updated together. Legacy single-project submissions remain valid. Project notes stay out of analytics. Turf retains its single-project form and corrected image.
+
+Verification: lint, TypeScript, production build, and all 13 chat/lead/consent tests PASS. New tests cover multi-service delivery, notes, new budget choices, selection-order deduplication, changed-note identity, invalid selections and hidden specialty rejection. Local browser checks PASS at 375, 390, and 1440px, with no overflow; only three confirmed outdoor choices/five existing areas in UI/schema; links and image alt text corrected. Browser-intercepted form tests check empty selections, backend failure without false success, successful serialization/confirmation, and no PII in conversion events. Zero live CRM records were created by these checks. Evidence: docs/firsthand-implementation/outdoor-first-round/local-checks.json.
+
+Release branch: codex/outdoor-first-round. Production rollback before this change: 09ac94e45d177d42f2f0c5e07225e7765dfdc4fb / dpl_A6rL32xvCG3hF9ygroXKNfkpsXs4. Production verification follows release; inspect current Git/Vercel state when resuming.

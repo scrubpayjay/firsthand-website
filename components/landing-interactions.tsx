@@ -95,7 +95,15 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
     pending.current = true;
     setBusy(true);
     setError("");
-    const data = Object.fromEntries(new FormData(e.currentTarget));
+    const formData = new FormData(e.currentTarget);
+    const data = Object.fromEntries(formData);
+    const projectTypes = formData.getAll("projectTypes");
+    if (kind === "outdoor-living" && !projectTypes.length) {
+      setError("Choose at least one project type.");
+      pending.current = false;
+      setBusy(false);
+      return;
+    }
     if (!submission.current) submission.current = crypto.randomUUID();
     try {
       const response = await fetch("/api/estimate", {
@@ -103,6 +111,7 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...data,
+          ...(kind === "outdoor-living" ? { projectTypes } : {}),
           landingPage: kind,
           submissionId: submission.current,
           trackingConsent: hasTrackingConsent(),
@@ -201,6 +210,18 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
               maxLength={10}
             />
           </label>
+          {kind === "outdoor-living" ? (
+            <fieldset className="estimate-wide estimate-project-types">
+              <legend>Project types</legend>
+              <p className="text-sm">Choose all that apply.</p>
+              {landingServices(kind).map((s) => (
+                <label key={s.title}>
+                  <input type="checkbox" name="projectTypes" value={s.title} />
+                  <span>{s.title}</span>
+                </label>
+              ))}
+            </fieldset>
+          ) : (
           <label className="estimate-wide">
             Project type
             <select name="projectType" defaultValue="" required>
@@ -212,6 +233,7 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
               ))}
             </select>
           </label>
+          )}
           {kind === "artificial-turf" ? (
             <label className="estimate-wide">
               Approximate square footage
@@ -238,7 +260,8 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
                     "Under $10,000",
                     "$10,000–$25,000",
                     "$25,000–$50,000",
-                    "$50,000+",
+                    "$50,000–$100,000",
+                    "$100,000+",
                     "Help me plan",
                   ].map((x) => (
                     <option key={x}>{x}</option>
@@ -262,6 +285,12 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
                 </select>
               </label>
             </>
+          )}
+          {kind === "outdoor-living" && (
+            <label className="estimate-wide">
+              Tell us about your project (optional)
+              <textarea name="projectDescription" rows={4} maxLength={2000} placeholder="How would you like to use your backyard?" />
+            </label>
           )}
         </div>
         <div className="estimate-honeypot" aria-hidden="true">
