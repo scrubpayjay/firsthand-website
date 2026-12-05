@@ -55,3 +55,12 @@ Outdoor estimates now select multiple confirmed services and collect optional pr
 Verification: lint, TypeScript, production build, and all 13 chat/lead/consent tests PASS. New tests cover multi-service delivery, notes, new budget choices, selection-order deduplication, changed-note identity, invalid selections and hidden specialty rejection. Local browser checks PASS at 375, 390, and 1440px, with no overflow; only three confirmed outdoor choices/five existing areas in UI/schema; links and image alt text corrected. Browser-intercepted form tests check empty selections, backend failure without false success, successful serialization/confirmation, and no PII in conversion events. Zero live CRM records were created by these checks. Evidence: docs/firsthand-implementation/outdoor-first-round/local-checks.json.
 
 Release branch: codex/outdoor-first-round. Production rollback before this change: 09ac94e45d177d42f2f0c5e07225e7765dfdc4fb / dpl_A6rL32xvCG3hF9ygroXKNfkpsXs4. Production verification follows release; inspect current Git/Vercel state when resuming.
+
+
+### Outdoor first-round production verification
+
+VERIFIED live December 5: PR #9 merged; application release 478b88974d6c0688fee1aa85f3c86230cb258803 is READY at dpl_EWN2YGPJnDaN6vhS88k2zJ7Z6J1z, firsthand-website-qtv8bjeup-mindaro.vercel.app, with both Firsthand domains assigned. The initial cached production build failed in Next Google-font cache resolution; a cache-free rebuild of the identical commit succeeded. No code/configuration change was needed for that build failure.
+
+The live-domain browser checks pass at 375, 390, and 1440px: new H1, corrected reviews/alt text, existing service links, three confirmed outdoor service choices, five existing coverage areas in visible content and schema, and no horizontal overflow. Intercepted browser form checks verify optional notes and multi-project serialization, validation, failure handling, confirmation, and conversion-event PII exclusion; they create no live CRM records. The separate 13 regression tests verify signed backend mapping and acknowledgements. No error/fatal log groups returned for the release deployment. Evidence: docs/firsthand-implementation/outdoor-first-round/production-checks.json.
+
+The temporary local verification server on 3230 was stopped. All requested first-round work is complete. Unconfirmed services/expanded landing coverage remain gated pending Ryan’s confirmation. Main contains the release and documentation; inspect current Git/Vercel state when resuming.

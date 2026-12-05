@@ -1,0 +1,27 @@
+{
+  "base": "https://www.firsthandlawns.com",
+  "checks": [
+    {
+      "clientForm": "empty selection blocked; failure stays on form; success confirmation; two services and notes serialized; no PII in conversions",
+      "liveRecordsCreated": 0
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "confirmedServices": 3,
+      "confirmedAreas": 5
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "confirmedServices": 3,
+      "confirmedAreas": 5
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "confirmedServices": 3,
+      "confirmedAreas": 5
+    }
+  ]
+}
