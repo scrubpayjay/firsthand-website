@@ -1,0 +1,565 @@
+{
+  "reviewDate": "2026-12-16",
+  "reportLastUpdated": "2026-12-10",
+  "googleIndexed": 27,
+  "exclusions": {
+    "redirects": 17,
+    "canonicalAlternates": 14,
+    "forbidden": 2,
+    "notFound": 1,
+    "robotsBlocked": 1,
+    "crawledNotIndexed": 59
+  },
+  "crawledNotIndexedBreakdown": {
+    "renderingAssetsAndFavicons": 54,
+    "htmlPages": 5
+  },
+  "actualPages": [
+    "https://firsthandlawns.com/services/sod-installation",
+    "https://firsthandlawns.com/services/hardscape-installation",
+    "https://firsthandlawns.com/blog",
+    "https://firsthandlawns.com/blog/bamboo-removal-windermere-hoa-approved",
+    "https://firsthandlawns.com/blog/hurricane-prep-central-florida-landscape-checklist"
+  ],
+  "forbiddenExamples": [
+    "https://firsthandlawns.com/wp-content/themes/Divi/*",
+    "https://firsthandlawns.com/wp-*.php"
+  ],
+  "robotsExample": "https://www.firsthandlawns.com/api/contact",
+  "notFoundExample": "An obsolete deployment-hashed Next CSS asset, last crawled November 1, 2026",
+  "historicalSodCanonical": "https://firsthand-website.vercel.app/services/sod-installation",
+  "currentCanonicalHost": "https://firsthandlawns.com",
+  "sitemapBefore": {
+    "url": "https://firsthandlawns.com/sitemap.xml",
+    "status": "Success in Search Console",
+    "discoveredPages": 42,
+    "liveUrls": 43,
+    "incorrectEntry": "/booking/thanks (noindex)"
+  },
+  "crawlBefore": [
+    {
+      "url": "https://firsthandlawns.com",
+      "final": "https://firsthandlawns.com",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1070,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/about",
+      "final": "https://firsthandlawns.com/about",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/about",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 661,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/artificial-turf",
+      "final": "https://firsthandlawns.com/artificial-turf",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/artificial-turf",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1295,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/blog",
+      "final": "https://firsthandlawns.com/blog",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/blog",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 431,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/blog/bamboo-removal-windermere-hoa-approved",
+      "final": "https://firsthandlawns.com/blog/bamboo-removal-windermere-hoa-approved",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/blog/bamboo-removal-windermere-hoa-approved",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1901,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/blog/hurricane-prep-central-florida-landscape-checklist",
+      "final": "https://firsthandlawns.com/blog/hurricane-prep-central-florida-landscape-checklist",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/blog/hurricane-prep-central-florida-landscape-checklist",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1687,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/blog/when-to-resod-winter-park-floratam-vs-empire-zoysia",
+      "final": "https://firsthandlawns.com/blog/when-to-resod-winter-park-floratam-vs-empire-zoysia",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/blog/when-to-resod-winter-park-floratam-vs-empire-zoysia",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1723,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/booking/thanks",
+      "final": "https://firsthandlawns.com/booking/thanks",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/booking/thanks",
+      "robots": [
+        "noindex, follow"
+      ],
+      "h1s": 1,
+      "words": 223,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/commercial",
+      "final": "https://firsthandlawns.com/commercial",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/commercial",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1099,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/contact",
+      "final": "https://firsthandlawns.com/contact",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/contact",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 597,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/financing",
+      "final": "https://firsthandlawns.com/financing",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/financing",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 740,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/outdoor-living",
+      "final": "https://firsthandlawns.com/outdoor-living",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/outdoor-living",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1456,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/pergolas",
+      "final": "https://firsthandlawns.com/pergolas",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/pergolas",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1005,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/portfolio",
+      "final": "https://firsthandlawns.com/portfolio",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/portfolio",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 526,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/privacy-policy",
+      "final": "https://firsthandlawns.com/privacy-policy",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/privacy-policy",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 858,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/reviews",
+      "final": "https://firsthandlawns.com/reviews",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/reviews",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 378,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas",
+      "final": "https://firsthandlawns.com/service-areas",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 591,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/bay-hill",
+      "final": "https://firsthandlawns.com/service-areas/bay-hill",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/bay-hill",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 921,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/college-park",
+      "final": "https://firsthandlawns.com/service-areas/college-park",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/college-park",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 911,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/heathrow",
+      "final": "https://firsthandlawns.com/service-areas/heathrow",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/heathrow",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 944,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/lake-nona",
+      "final": "https://firsthandlawns.com/service-areas/lake-nona",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/lake-nona",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1030,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/montverde",
+      "final": "https://firsthandlawns.com/service-areas/montverde",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/montverde",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1076,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/orlando",
+      "final": "https://firsthandlawns.com/service-areas/orlando",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/orlando",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 875,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/windermere",
+      "final": "https://firsthandlawns.com/service-areas/windermere",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/windermere",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 853,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/service-areas/winter-park",
+      "final": "https://firsthandlawns.com/service-areas/winter-park",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/service-areas/winter-park",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 954,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services",
+      "final": "https://firsthandlawns.com/services",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 829,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/bamboo-trimming-removal",
+      "final": "https://firsthandlawns.com/services/bamboo-trimming-removal",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/bamboo-trimming-removal",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1190,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/christmas-lights",
+      "final": "https://firsthandlawns.com/services/christmas-lights",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/christmas-lights",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1084,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/fall-spring-landscape-cleanups",
+      "final": "https://firsthandlawns.com/services/fall-spring-landscape-cleanups",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/fall-spring-landscape-cleanups",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1099,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/gutter-cleaning",
+      "final": "https://firsthandlawns.com/services/gutter-cleaning",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/gutter-cleaning",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1098,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/hardscape-installation",
+      "final": "https://firsthandlawns.com/services/hardscape-installation",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/hardscape-installation",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1117,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/irrigation",
+      "final": "https://firsthandlawns.com/services/irrigation",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/irrigation",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1145,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/landscape-design",
+      "final": "https://firsthandlawns.com/services/landscape-design",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/landscape-design",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1197,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/lawn-maintenance",
+      "final": "https://firsthandlawns.com/services/lawn-maintenance",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/lawn-maintenance",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1054,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/leaf-cleanup-removal",
+      "final": "https://firsthandlawns.com/services/leaf-cleanup-removal",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/leaf-cleanup-removal",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1064,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/mulch-refresh-installation",
+      "final": "https://firsthandlawns.com/services/mulch-refresh-installation",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/mulch-refresh-installation",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1074,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/pressure-washing",
+      "final": "https://firsthandlawns.com/services/pressure-washing",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/pressure-washing",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1110,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/property-cleanup",
+      "final": "https://firsthandlawns.com/services/property-cleanup",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/property-cleanup",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1146,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/sod-installation",
+      "final": "https://firsthandlawns.com/services/sod-installation",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/sod-installation",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1128,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/stump-grinding-removal",
+      "final": "https://firsthandlawns.com/services/stump-grinding-removal",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/stump-grinding-removal",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1060,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/services/tree-trimming-removal",
+      "final": "https://firsthandlawns.com/services/tree-trimming-removal",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/services/tree-trimming-removal",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 1164,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/sms-terms",
+      "final": "https://firsthandlawns.com/sms-terms",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/sms-terms",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 512,
+      "xRobots": null
+    },
+    {
+      "url": "https://firsthandlawns.com/terms",
+      "final": "https://firsthandlawns.com/terms",
+      "status": 200,
+      "canonical": "https://firsthandlawns.com/terms",
+      "robots": [
+        "index, follow"
+      ],
+      "h1s": 1,
+      "words": 458,
+      "xRobots": null
+    }
+  ],
+  "intendedChanges": [
+    "Exclude both noindex thank-you pages from the sitemap",
+    "Allow thank-you page crawling so Google can read the noindex directive; retain /api/ crawl block",
+    "Retain intentional canonical alternates and migration redirects",
+    "Request fresh indexing for actual content pages and newly published landing pages",
+    "Resubmit corrected sitemap"
+  ],
+  "importantLimitation": "Google decides indexing asynchronously; asset exclusions are expected and cannot be reported as missing business pages."
+}

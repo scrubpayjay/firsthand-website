@@ -6,11 +6,10 @@ module.exports = {
   generateIndexSitemap: false,
   changefreq: "weekly",
   priority: 0.7,
-  exclude: ["/contact/thanks", "/api/*"],
+  exclude: ["/contact/thanks", "/booking/thanks", "/api/*"],
   robotsTxtOptions: {
     policies: [
-      { userAgent: "*", allow: "/" },
-      { userAgent: "*", disallow: ["/api/", "/contact/thanks"] },
+      { userAgent: "*", allow: "/", disallow: ["/api/"] },
     ],
   },
   transform: async (config, path) => {
