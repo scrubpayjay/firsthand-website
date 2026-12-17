@@ -1,0 +1,18 @@
+{
+  "base": "https://www.firsthandlawns.com",
+  "results": [
+    {
+      "width": 375,
+      "newOptions": 6,
+      "unique": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "newOptions": 6,
+      "unique": true,
+      "overflow": false
+    }
+  ],
+  "crmRecordsCreated": 0
+}

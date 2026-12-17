@@ -1,0 +1,42 @@
+{
+  "base": "https://www.firsthandlawns.com",
+  "results": [
+    {
+      "width": 375,
+      "overflow": false,
+      "canonical": true,
+      "serviceSchema": true,
+      "formSource": "pergolas",
+      "scope": "Pergolas & Covered Patios",
+      "links": true,
+      "dockHeight": 65.78125,
+      "chatBottom": 939.609375,
+      "chatLeft": 251.078125
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "canonical": true,
+      "serviceSchema": true,
+      "formSource": "pergolas",
+      "scope": "Pergolas & Covered Patios",
+      "links": true,
+      "dockHeight": 65.78125,
+      "chatBottom": 939.609375,
+      "chatLeft": 261.078125
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "canonical": true,
+      "serviceSchema": true,
+      "formSource": "pergolas",
+      "scope": "Pergolas & Covered Patios",
+      "links": true,
+      "dockHeight": 0,
+      "chatBottom": 930,
+      "chatLeft": 20
+    }
+  ],
+  "crmRecordsCreated": 0
+}

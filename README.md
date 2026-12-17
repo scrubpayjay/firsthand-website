@@ -4,6 +4,7 @@ Next.js marketing website for Firsthand Lawn and Landscape, deployed from this r
 
 - Production: [firsthandlawns.com](https://www.firsthandlawns.com)
 - Outdoor Living: [/outdoor-living](https://www.firsthandlawns.com/outdoor-living)
+- Pergolas: [/pergolas](https://www.firsthandlawns.com/pergolas)
 - Artificial Turf: [/artificial-turf](https://www.firsthandlawns.com/artificial-turf)
 - GitHub: [scrubpayjay/firsthand-website](https://github.com/scrubpayjay/firsthand-website)
 - Vercel: `mindaro/firsthand-website` (`prj_jsLxTw8PThxR1ZkL5584sj4QfAG9`)
@@ -18,7 +19,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 pnpm lint
 pnpm typecheck
-node --test scripts/landing-leads.test.cjs scripts/chat.test.cjs
+node --test scripts/landing-leads.test.cjs scripts/chat.test.cjs scripts/contact-services.test.cjs
 pnpm build
 pnpm start
 ```
