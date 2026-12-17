@@ -20,7 +20,7 @@ export const landingLeadSchema = z
       }, "Enter a US phone number"),
     zip: z.string().regex(/^\d{5}(?:-\d{4})?$/),
     projectType: z.string().max(100).optional(),
-    projectTypes: z.array(z.string().max(100)).min(1).max(8).optional(),
+    projectTypes: z.array(z.string().max(100)).min(1).max(16).optional(),
     projectDescription: z.string().trim().max(2000).optional(),
     squareFootage: z
       .string()

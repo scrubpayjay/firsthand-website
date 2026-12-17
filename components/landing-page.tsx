@@ -236,7 +236,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
               <p className="landing-hero-description">
                 {turf
                   ? "From residential lawns and backyards to pet-friendly turf and custom outdoor living spaces, we handle every step of the installation process."
-                  : "From beautiful paver patios to complete backyard transformations, Firsthand Lawn and Landscape brings your outdoor vision to life."}
+                  : "From beautiful paver patios to complete backyard transformations, Firsthand Lawn and Landscape brings your outdoor vision to life with pergolas, covered patios, outdoor kitchens, fire and water features, and landscape lighting."}
               </p>
               <div className="landing-hero-actions">
                 <LandingLink
@@ -284,7 +284,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
               <span>
                 {turf
                   ? "Artificial turf · Backyard possibilities"
-                  : "Patios · Landscapes · Outdoor gathering"}
+                  : "Pergolas · Kitchens · Outdoor gathering"}
                 <ArrowUpRight size={18} />
               </span>
             </a>
@@ -356,7 +356,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
             copy={
               turf
                 ? "Start with residential, backyard, or pet-friendly synthetic grass. We’ll help match materials and preparation to how you use your outdoor space."
-                : "Start with the whole space, then choose the details. A paver patio for gathering, a connected walkway, and landscaping that brings it all together."
+                : "Start with the whole space, then choose the details. Choose the details that fit your life: a covered patio for gathering, an outdoor kitchen, fire or water features, lighting, and landscaping that brings it all together."
             }
           />
           <div className="landing-service-grid">
@@ -376,7 +376,7 @@ export function LandingPage({ kind }: { kind: LandingKind }) {
                 ) : (
                   <div className="landing-service-number">
                     <span>0{i + 1}</span>
-                    {i === 2 ? <Dog /> : <Leaf />}
+                    {turf && i === 2 ? <Dog /> : <Leaf />}
                   </div>
                 )}
                 <div className="landing-service-copy">

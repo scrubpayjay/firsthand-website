@@ -10,7 +10,7 @@ export type LandingService = {
   href?: string;
   confirmed: boolean;
 };
-// Specialty scope stays out of public copy and form options until the owner confirms it.
+// Previously held offerings and expanded coverage approved for publication December 16, 2026.
 export const OUTDOOR_SERVICES: LandingService[] = [
   {
     title: "Custom Outdoor Living Spaces",
@@ -29,18 +29,19 @@ export const OUTDOOR_SERVICES: LandingService[] = [
   {
     title: "Pergolas & Covered Patios",
     copy: "Custom pergolas, shade structures, covered patios, and comfortable outdoor seating.",
-    photo: "landscape-ryan-10.jpg",
-    confirmed: false,
+    photo: "outdoor-living-design-inspiration.webp",
+    photoAlt: "Pergola and covered seating area in an outdoor living design concept",
+    confirmed: true,
   },
   {
     title: "Outdoor Kitchens & Entertainment Areas",
-    copy: "Built-in grilling stations, kitchen islands, countertops, and bar seating for outdoor entertaining.",
-    confirmed: false,
+    copy: "Built-in grilling stations, BBQ islands, countertops, cabinetry, and outdoor bar seating designed around the way you cook and entertain.",
+    confirmed: true,
   },
   {
-    title: "Fire Pits & Outdoor Fire Features",
-    copy: "Fire pits, fire bowls, seating walls, and inviting gathering spaces.",
-    confirmed: false,
+    title: "Fire & Water Features",
+    copy: "Bring your gathering space together with fire pits, outdoor fireplaces, fountains, waterfalls, and decorative water features. Layout, materials, and utility requirements are defined for your property.",
+    confirmed: true,
   },
   {
     title: "Landscape Design & Installation",
@@ -52,7 +53,18 @@ export const OUTDOOR_SERVICES: LandingService[] = [
   {
     title: "Pool Decks & Outdoor Surrounds",
     copy: "Pool deck pavers, travertine surfaces, decorative borders, drainage, and surrounding landscaping.",
-    confirmed: false,
+    confirmed: true,
+  },
+  {
+    title: "Artificial Turf & Putting Greens",
+    copy: "Combine residential and pet-friendly artificial turf, paver accents, and backyard putting greens with your wider outdoor living design.",
+    href: "/artificial-turf",
+    confirmed: true,
+  },
+  {
+    title: "Outdoor & Landscape Lighting",
+    copy: "Extend your outdoor space into the evening with pathway lighting, landscape accents, patio and pergola lighting, and smart lighting options.",
+    confirmed: true,
   },
 ];
 export const TURF_SERVICES: LandingService[] = [
@@ -79,7 +91,7 @@ export const TURF_SERVICES: LandingService[] = [
   {
     title: "Custom Backyard Putting Greens",
     copy: "A dedicated golf practice area with professionally prepared surfaces and finishing details.",
-    confirmed: false,
+    confirmed: true,
   },
   {
     title: "Artificial Turf Replacement & Lawn Conversion",
@@ -115,6 +127,23 @@ export const TURF_FAQS = [
   },
 ];
 export const OUTDOOR_FAQS = [
+  {
+    question: "Do you install pergolas and covered patios?",
+    answer: "Yes. We offer pergolas, covered patios, and outdoor shade structures. We review your layout, materials, site conditions, and any applicable approvals when defining your project.",
+  },
+  {
+    question: "Can you design an outdoor kitchen or entertainment area?",
+    answer: "Yes. Outdoor kitchens, grilling islands, counters, and bar seating can be planned with your patio and landscape. Equipment choices and utility requirements are addressed in your project scope.",
+  },
+  {
+    question: "Can you include fire features, water features, and lighting?",
+    answer: "Yes. Fire pits, outdoor fireplaces, water features, and landscape lighting can be incorporated into an outdoor living project. The proposal identifies your selected features and installation requirements.",
+  },
+  {
+    question: "Do you renovate pool decks and install putting greens?",
+    answer: "Yes. We offer pool-deck pavers and surrounds, artificial turf, and backyard putting greens. Share your existing layout and goals so we can recommend a coordinated plan.",
+  },
+
   {
     question: "Where do we start with a backyard transformation?",
     answer:
@@ -153,6 +182,15 @@ export const LANDING_AREAS = [
   "Windermere",
   "Bay Hill",
   "Lake Nona",
+  "Dr. Phillips",
+  "Winter Garden",
+  "Horizon West",
+  "College Park",
+  "Baldwin Park",
+  "Maitland",
+  "Heathrow",
+  "Montverde",
+  "Clermont",
 ];
 export function landingServices(kind: LandingKind) {
   return (kind === "artificial-turf" ? TURF_SERVICES : OUTDOOR_SERVICES).filter(
@@ -166,7 +204,7 @@ export function landingMetadata(kind: LandingKind): Metadata {
     : "Outdoor Living Design & Installation in Orlando, FL";
   const description = turf
     ? "Residential, backyard, and pet-friendly artificial turf installation in Orlando. Explore preparation, drainage, maintenance, and a free property-specific estimate."
-    : "Custom outdoor living design and installation in Orlando. Plan your backyard transformation with paver patios, hardscaping, and landscape installation. Free estimates.";
+    : "Custom outdoor living design and installation in Orlando. Explore pergolas, covered patios, outdoor kitchens, fire features, pavers, and landscaping. Free estimates.";
   return {
     title,
     description,

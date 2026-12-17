@@ -64,7 +64,7 @@ test("estimate validation, delivery, attribution, and duplicate contract", async
           { ...valid, phone: "abc" },
           { ...valid, zip: "no" },
           { ...valid, website: "spam" },
-          { ...valid, projectType: "Custom Backyard Putting Greens" },
+          { ...valid, projectType: "Roof Replacement" },
           { ...valid, squareFootage: "0" },
           "{",
         ])
@@ -162,11 +162,17 @@ test("estimate validation, delivery, attribution, and duplicate contract", async
       assert.equal((await POST(request({ ...inquiry, projectDescription: "Different project scope" }))).status, 200);
       assert.notEqual(payloads.at(-1).idempotency_key, sent.idempotency_key);
       assert.equal((await POST(request({ ...inquiry, budget: "$50,000–$100,000" }))).status, 200);
+      const { landingServices } = require("../lib/landing-pages.ts");
+      const allOutdoor = landingServices("outdoor-living").map(s => s.title);
+      assert.equal((await POST(request({ ...inquiry, projectTypes: allOutdoor }))).status, 200);
+      assert.deepEqual(payloads.at(-1).services, [...allOutdoor].sort());
+      assert.equal((await POST(request({ ...valid, projectType: "Custom Backyard Putting Greens" }))).status, 200);
+      assert.deepEqual(payloads.at(-1).services, ["Custom Backyard Putting Greens"]);
       const count = payloads.length;
       for (const change of [
         { projectTypes: [] },
-        { projectTypes: ["Outdoor Kitchens & Entertainment Areas"] },
-        { projectTypes: ["Pergolas & Covered Patios"] },
+        { projectTypes: ["Roof Replacement"] },
+        { projectTypes: ["Nonexistent service"] },
         { projectDescription: "x".repeat(2001) },
         { projectType: "Custom Backyard Putting Greens" },
       ]) assert.equal((await POST(request({ ...inquiry, ...change }))).status, 400);

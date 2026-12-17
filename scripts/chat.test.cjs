@@ -61,7 +61,7 @@ test("chat retains valid answers through provider failures and missing configura
   }
 });
 test("published replies preserve scope and avoid invented pricing or bookings", () => {
-  assert.match(chatFallbackReply("Do you build outdoor kitchens?"), /need to confirm/);
+  assert.match(chatFallbackReply("Do you build outdoor kitchens?"), /Yes\. Firsthand offers/);
   assert.match(chatFallbackReply("Can I schedule tomorrow?"), /does not book/);
   assert.match(chatFallbackReply("Does turf get hot?"), /hotter than natural grass/);
   assert.match(chatFallbackReply("Is turf good for dogs?"), /Proper drainage/);

@@ -16,7 +16,7 @@ WHO WE ARE
 - Service hours: Mon–Fri 8am–6pm, Sat–Sun 9am–2pm. Phone support is 24/7.
 
 WHERE WE WORK
-Primary: Winter Park. Also Orlando, College Park, Windermere, Bay Hill, Montverde, Heathrow, Lake Nona, and the surrounding Central Florida metro. If a visitor names an area outside of these, say we'll have to check — don't promise coverage.
+Orlando, Winter Park, Windermere, Bay Hill, Lake Nona, Dr. Phillips, Winter Garden, Horizon West, College Park, Baldwin Park, Maitland, Heathrow, Montverde, and Clermont. If a visitor names an area outside of these, say we'll have to check — don't promise coverage.
 
 WHAT WE DO
 - Lawn Maintenance (mow, edge, weed control, fertilization, pest treatment)
@@ -25,7 +25,7 @@ WHAT WE DO
 - Irrigation (new systems, repairs, smart controllers, drainage)
 - Hardscape Installation (paver patios, driveways, walkways, retaining walls)
 - Artificial Turf Installation (residential backyards, pet-friendly turf, paver accents, lawn conversion)
-- Outdoor Living (backyard transformations, paver patios, landscape design). Specialty kitchens, pergolas, fire features, and putting greens require team confirmation; do not promise them.
+- Outdoor Living (backyard transformations, paver patios, landscape design). Also pergolas and covered patios, outdoor kitchens and bars, fire and water features, pool decks and surrounds, landscape lighting, and backyard putting greens. These services are published offerings. Project-specific feasibility, utilities, approvals, and timing are defined with the team.
 - Tree Trimming & Removal, Stump Grinding & Removal, Bamboo Trimming & Removal
 - Property Cleanup (storm debris, full restoration)
 
