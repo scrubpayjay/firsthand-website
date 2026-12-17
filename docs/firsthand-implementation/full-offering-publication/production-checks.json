@@ -1,0 +1,38 @@
+{
+  "base": "https://www.firsthandlawns.com",
+  "results": [
+    {
+      "route": "outdoor-living",
+      "width": 390,
+      "serviceCards": 9,
+      "coverageAreas": 14,
+      "formAndSchemaMatch": true,
+      "overflow": false
+    },
+    {
+      "route": "artificial-turf",
+      "width": 390,
+      "serviceCards": 6,
+      "coverageAreas": 14,
+      "formAndSchemaMatch": true,
+      "overflow": false
+    },
+    {
+      "route": "outdoor-living",
+      "width": 1440,
+      "serviceCards": 9,
+      "coverageAreas": 14,
+      "formAndSchemaMatch": true,
+      "overflow": false
+    },
+    {
+      "route": "artificial-turf",
+      "width": 1440,
+      "serviceCards": 6,
+      "coverageAreas": 14,
+      "formAndSchemaMatch": true,
+      "overflow": false
+    }
+  ],
+  "crmRecordsCreated": 0
+}

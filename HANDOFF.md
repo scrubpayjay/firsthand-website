@@ -17,7 +17,7 @@ The user explicitly approved publishing pergolas and all held-back services and 
 
 ## Verification and release
 
-Lint, TypeScript, production build, and all 13 chat/lead/consent tests pass. Updated tests verify newly published offerings reach the signed receiver, including all nine outdoor services together and turf putting greens. Unknown services remain rejected. Responsive browser/release checks follow before completion.
+Lint, TypeScript, production build, and all 13 chat/lead/consent tests pass. Updated tests verify newly published offerings reach the signed receiver, including all nine outdoor services together and turf putting greens. Unknown services remain rejected. Responsive browser/release checks passed; details below.
 
 Repository /Users/JGrant 1/code/firsthand-website; GitHub scrubpayjay/firsthand-website. Production main pushes deploy Vercel project prj_jsLxTw8PThxR1ZkL5584sj4QfAG9, team team_m5YDilrP62GNe0RgPUYi2e62. Before-release rollback: 54b20ab7c4b5cbeec8df48944e0ae79a4f2592e6 / dpl_7R2HVJpNYap6cqFuQzhZUvkBWBci. Inspect actual Git/deployment state when resuming.
 
@@ -28,3 +28,10 @@ Repository /Users/JGrant 1/code/firsthand-website; GitHub scrubpayjay/firsthand-
 - Prior evidence lives under docs/firsthand-implementation. Do not interpret earlier hidden-scope reports as the current published catalog.
 
 Local production-server browser checks PASS at 390 and 1440px: nine outdoor cards, six turf cards, matching form/schema choices, 14 communities on each page, no horizontal overflow, pergola FAQ visible, and all nine outdoor categories serialized on submission. The browser submission was intercepted; zero real CRM records were created. Evidence: docs/firsthand-implementation/full-offering-publication/local-checks.json.
+
+
+## Verified production release
+
+Application commit df52dab04581eadc1b3dba7d76f9c8816c7c5bc1 is deployed READY as dpl_AiLf4aM3it7cqVZSeWmCLh3aTWn9 (firsthand-website-bmxg8mz19-mindaro.vercel.app). Verified against https://www.firsthandlawns.com at 390/1440px: nine outdoor categories and matching form choices, six turf categories including putting greens, 14 coverage communities on each page and in schema, pergola FAQ visible, no horizontal overflow. All-nine-category form serialization passed with an intercepted request; no real CRM records were created. No error/fatal log groups were returned for this release. Evidence: docs/firsthand-implementation/full-offering-publication/production-checks.json.
+
+The local verification server was stopped. All requested publication work is complete; no content approval remains. GitHub main contains the implementation and documentation. A documentation-only follow-up records this verification. Read current Git/Vercel state before future work.
