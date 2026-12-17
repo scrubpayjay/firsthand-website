@@ -112,3 +112,10 @@ At the December 5 release, specialty services and expanded coverage remained hid
 ## Full offering publication — December 16, 2026
 
 The user explicitly approved publishing all held-back services and expanded coverage, superseding prior gating instructions. Outdoor Living now includes pergolas/covered patios, outdoor kitchens, fire/water features, pool-deck surrounds, artificial turf/putting greens, and landscape lighting alongside the existing services. Artificial Turf includes backyard putting greens. Both landing pages cover all 14 communities in the reviewed brief. Cards, FAQs, estimate options, schema, metadata, and chat knowledge reflect the published scope. The estimate API validates every selected service and supports selecting all nine outdoor categories. Project-specific requirements remain part of the proposal; no sample price ranges or invented credentials/reviews were added.
+
+
+## Dedicated pergolas landing page — December 16, 2026
+
+The user authorized creating and publishing `/pergolas`. The page covers pergola/covered-patio design, materials/layout considerations, installation process, FAQs, and the 14 published service areas. It has its own metadata, canonical, Service/FAQ/Breadcrumb graph, and a dedicated estimate source. The existing signed CRM path and consent/CallRail/mobile dock are reused; the pergola project type is preselected and server-validated. Outdoor Living, desktop/mobile Services navigation, footer, and Services index link to the new route. Sitemap includes the new route. No standalone project-completion claims or illustrative price ranges are added.
+
+The main `/contact` Get a Quote form now derives additional options from the published outdoor catalog, including pergolas, kitchens, fire/water features, pool decks, turf/putting greens, and lighting. Existing service options are retained and duplicate labels are removed. The same list drives browser and server validation; `/api/contact` preserves selected services in the signed CRM request.

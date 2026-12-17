@@ -178,6 +178,20 @@ test("estimate validation, delivery, attribution, and duplicate contract", async
       ]) assert.equal((await POST(request({ ...inquiry, ...change }))).status, 400);
       assert.equal(payloads.length, count, "invalid scope never reaches CRM");
     });
+    await t.test("pergola landing source, service restriction, and project notes reach CRM", async () => {
+      const inquiry = { ...valid, landingPage: "pergolas", projectType: undefined,
+        projectTypes: ["Pergolas & Covered Patios"], projectDescription: "Shade for a dining patio",
+        budget: "$25,000–$50,000", startDate: "1–3 months" };
+      assert.equal((await POST(request(inquiry))).status, 200);
+      assert.deepEqual(payloads.at(-1).services, ["Pergolas & Covered Patios"]);
+      assert.match(payloads.at(-1).message, /Landing page: \/pergolas/);
+      assert.match(payloads.at(-1).message, /Shade for a dining patio/);
+      const count = payloads.length;
+      for (const change of [{ projectTypes: ["Outdoor Kitchens & Entertainment Areas"] }, { budget: undefined }, { startDate: undefined }]) {
+        assert.equal((await POST(request({ ...inquiry, ...change }))).status, 400);
+      }
+      assert.equal(payloads.length, count);
+    });
     await t.test(
       "backend errors, pending rows, malformed acceptance never show success",
       async () => {

@@ -3,7 +3,7 @@ import { ATTRIBUTION_KEYS } from "./landing-tracking";
 import { landingServices } from "./landing-pages";
 export const landingLeadSchema = z
   .object({
-    landingPage: z.enum(["outdoor-living", "artificial-turf"]),
+    landingPage: z.enum(["outdoor-living", "artificial-turf", "pergolas"]),
     name: z.string().trim().min(2).max(100),
     email: z.string().trim().toLowerCase().email().max(200),
     phone: z
@@ -70,7 +70,7 @@ export const landingLeadSchema = z
         path: ["squareFootage"],
         message: "Enter approximate square footage",
       });
-    if (v.landingPage === "outdoor-living" && (!v.budget || !v.startDate))
+    if (v.landingPage !== "artificial-turf" && (!v.budget || !v.startDate))
       ctx.addIssue({
         code: "custom",
         path: ["budget"],

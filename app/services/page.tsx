@@ -65,6 +65,7 @@ export default function ServicesIndexPage() {
         <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {[
             { slug: "outdoor-living", name: "Outdoor Living", description: "Backyard transformations, paver patios, and outdoor entertaining spaces.", Icon: Armchair },
+            { slug: "pergolas", name: "Pergolas & Covered Patios", description: "Custom backyard shade, pergola installation, and covered outdoor gathering spaces.", Icon: Armchair },
             { slug: "artificial-turf", name: "Artificial Turf", description: "Residential, backyard, and pet-friendly artificial turf installation.", Icon: Sprout },
           ].map(({ slug, name, description, Icon }) => (
             <li key={slug}>

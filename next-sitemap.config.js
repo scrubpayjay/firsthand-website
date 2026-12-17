@@ -19,6 +19,7 @@ module.exports = {
       "/",
       "/contact",
       "/outdoor-living",
+      "/pergolas",
       "/artificial-turf",
       "/portfolio",
       "/financing",

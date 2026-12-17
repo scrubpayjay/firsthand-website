@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site-config";
 
-export type LandingKind = "outdoor-living" | "artificial-turf";
+export type LandingKind = "outdoor-living" | "artificial-turf" | "pergolas";
 export type LandingService = {
   title: string;
   copy: string;
@@ -28,6 +28,7 @@ export const OUTDOOR_SERVICES: LandingService[] = [
   },
   {
     title: "Pergolas & Covered Patios",
+    href: "/pergolas",
     copy: "Custom pergolas, shade structures, covered patios, and comfortable outdoor seating.",
     photo: "outdoor-living-design-inspiration.webp",
     photoAlt: "Pergola and covered seating area in an outdoor living design concept",
@@ -193,16 +194,19 @@ export const LANDING_AREAS = [
   "Clermont",
 ];
 export function landingServices(kind: LandingKind) {
-  return (kind === "artificial-turf" ? TURF_SERVICES : OUTDOOR_SERVICES).filter(
+  const services = kind === "pergolas"
+    ? OUTDOOR_SERVICES.filter((s) => s.title === "Pergolas & Covered Patios")
+    : kind === "artificial-turf" ? TURF_SERVICES : OUTDOOR_SERVICES;
+  return services.filter(
     (s) => s.confirmed,
   );
 }
 export function landingMetadata(kind: LandingKind): Metadata {
   const turf = kind === "artificial-turf";
-  const title = turf
+  const title = kind === "pergolas" ? "Pergola Installation & Covered Patios in Orlando, FL" : turf
     ? "Artificial Turf Installation in Orlando, FL"
     : "Outdoor Living Design & Installation in Orlando, FL";
-  const description = turf
+  const description = kind === "pergolas" ? "Custom pergolas, covered patios, and backyard shade in Orlando and Central Florida. Plan your layout, materials, and installation with Firsthand. Free estimates." : turf
     ? "Residential, backyard, and pet-friendly artificial turf installation in Orlando. Explore preparation, drainage, maintenance, and a free property-specific estimate."
     : "Custom outdoor living design and installation in Orlando. Explore pergolas, covered patios, outdoor kitchens, fire features, pavers, and landscaping. Free estimates.";
   return {
@@ -216,8 +220,8 @@ export function landingMetadata(kind: LandingKind): Metadata {
       url: `${SITE_URL}/${kind}`,
       images: [
         {
-          url: `${SITE_URL}/photos/${turf ? "lawn-landscape-card-1.jpg" : "hardscape-ryan-1.jpg"}`,
-          alt: turf
+          url: kind === "pergolas" ? `${SITE_URL}/photos/outdoor-living-design-inspiration.webp` : `${SITE_URL}/photos/${turf ? "lawn-landscape-card-1.jpg" : "hardscape-ryan-1.jpg"}`,
+          alt: kind === "pergolas" ? "Pergola and patio design inspiration" : turf
             ? "Firsthand landscape project; natural lawn shown"
             : "Firsthand paver patio project",
         },

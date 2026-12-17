@@ -98,7 +98,7 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
     const formData = new FormData(e.currentTarget);
     const data = Object.fromEntries(formData);
     const projectTypes = formData.getAll("projectTypes");
-    if (kind === "outdoor-living" && !projectTypes.length) {
+    if (kind !== "artificial-turf" && !projectTypes.length) {
       setError("Choose at least one project type.");
       pending.current = false;
       setBusy(false);
@@ -111,7 +111,7 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...data,
-          ...(kind === "outdoor-living" ? { projectTypes } : {}),
+          ...(kind !== "artificial-turf" ? { projectTypes } : {}),
           landingPage: kind,
           submissionId: submission.current,
           trackingConsent: hasTrackingConsent(),
@@ -210,13 +210,13 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
               maxLength={10}
             />
           </label>
-          {kind === "outdoor-living" ? (
+          {kind !== "artificial-turf" ? (
             <fieldset className="estimate-wide estimate-project-types">
               <legend>Project types</legend>
               <p className="text-sm">Choose all that apply.</p>
               {landingServices(kind).map((s) => (
                 <label key={s.title}>
-                  <input type="checkbox" name="projectTypes" value={s.title} />
+                  <input type="checkbox" name="projectTypes" value={s.title} defaultChecked={kind === "pergolas"} />
                   <span>{s.title}</span>
                 </label>
               ))}
@@ -286,7 +286,7 @@ export function EstimateForm({ kind }: { kind: LandingKind }) {
               </label>
             </>
           )}
-          {kind === "outdoor-living" && (
+          {kind !== "artificial-turf" && (
             <label className="estimate-wide">
               Tell us about your project (optional)
               <textarea name="projectDescription" rows={4} maxLength={2000} placeholder="How would you like to use your backyard?" />

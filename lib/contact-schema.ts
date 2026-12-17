@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { landingServices } from "./landing-pages";
 import { SERVICES, SERVICE_AREAS } from "./site-config";
 
 export const CITY_OPTIONS = [
@@ -8,7 +9,10 @@ export const CITY_OPTIONS = [
 ] as const;
 
 export const SERVICE_OPTIONS = [
-  ...SERVICES.map((s) => s.name),
+  ...new Set([
+    ...landingServices("outdoor-living").map((s) => s.title),
+    ...SERVICES.map((s) => s.name),
+  ]),
   "Other",
 ] as const;
 

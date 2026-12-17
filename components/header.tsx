@@ -71,6 +71,7 @@ export function Header() {
               <Link href="/services" className="block rounded-md px-2 py-2 text-xs font-medium text-muted-foreground hover:text-foreground">Services</Link>
               <div className="absolute left-0 top-full w-72 rounded-lg border border-border bg-background p-3 shadow-lg hidden group-hover:block group-focus-within:block">
                 <Link href="/outdoor-living" className="block rounded px-3 py-2 text-sm hover:bg-muted">Outdoor Living</Link>
+                <Link href="/pergolas" className="block rounded px-3 py-2 text-sm hover:bg-muted">Pergolas & Covered Patios</Link>
                 <Link href="/artificial-turf" className="block rounded px-3 py-2 text-sm hover:bg-muted">Artificial Turf</Link>
                 <Link href="/services" className="block rounded px-3 py-2 text-sm hover:bg-muted">Explore all services</Link>
               </div>
@@ -144,7 +145,7 @@ export function Header() {
                 All services
               </div>
               <ul className="grid grid-cols-1 gap-0.5">
-                {[{ href: "/outdoor-living", name: "Outdoor Living" }, { href: "/artificial-turf", name: "Artificial Turf" }].map((s) => (
+                {[{ href: "/outdoor-living", name: "Outdoor Living" }, { href: "/artificial-turf", name: "Artificial Turf" }, { href: "/pergolas", name: "Pergolas & Covered Patios" }].map((s) => (
                   <li key={s.href}><Link href={s.href} onClick={() => setOpen(false)} className="block rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground">{s.name}</Link></li>
                 ))}
                 {SERVICES.map((s) => (
