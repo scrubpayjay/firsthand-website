@@ -1,0 +1,425 @@
+{
+  "reviewDate": "2026-12-16",
+  "applicationCommit": "a6f0f3856929bc331a5026c194698523433180ff",
+  "applicationDeployment": "dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+  "liveConfiguration": {
+    "url": "https://firsthandlawns.com/sitemap.xml",
+    "urls": 42,
+    "confirmationPagesExcluded": true,
+    "canonicalHost": "https://firsthandlawns.com",
+    "pergolasIncluded": true,
+    "robots": "# *\nUser-agent: *\nAllow: /\nDisallow: /api/\n\n# Host\nHost: https://firsthandlawns.com\n\n# Sitemaps\nSitemap: https://firsthandlawns.com/sitemap.xml\n"
+  },
+  "renderingAssetsAndRedirects": {
+    "assets": [
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/001i5ohv2vy8e.css?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "text/css; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/09hyzfzybrs4f.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/09thkkko0fh9u.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0a40sy4tk8ioe.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0flr-1o~njx8c.css?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "text/css; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0gd6ma259iuz_.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0i849itgt0bfo.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0n~v8~rri7~t2.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0xc3cny82wt.~.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/0~~4.t7a9s092.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/chunks/turbopack-0wb4nu00p~wg0.js?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "application/javascript; charset=utf-8"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "font/woff2"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/media/70e3db2de7f94926-s.p.0~0iy9faq3424.woff2?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "font/woff2"
+      },
+      {
+        "url": "https://firsthandlawns.com/_next/static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2?dpl=dpl_2cbUjb4yZPjx5rYoAkxxVuKM7UWK",
+        "status": 200,
+        "type": "font/woff2"
+      }
+    ],
+    "redirects": [
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/about-us",
+            "status": 308,
+            "location": "/about"
+          },
+          {
+            "url": "https://firsthandlawns.com/about",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/about-us/",
+            "status": 308,
+            "location": "/about-us"
+          },
+          {
+            "url": "https://firsthandlawns.com/about-us",
+            "status": 308,
+            "location": "/about"
+          },
+          {
+            "url": "https://firsthandlawns.com/about",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/projects",
+            "status": 308,
+            "location": "/portfolio"
+          },
+          {
+            "url": "https://firsthandlawns.com/portfolio",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/projects/",
+            "status": 308,
+            "location": "/projects"
+          },
+          {
+            "url": "https://firsthandlawns.com/projects",
+            "status": 308,
+            "location": "/portfolio"
+          },
+          {
+            "url": "https://firsthandlawns.com/portfolio",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/contact-us",
+            "status": 308,
+            "location": "/contact"
+          },
+          {
+            "url": "https://firsthandlawns.com/contact",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/contact-us/",
+            "status": 308,
+            "location": "/contact-us"
+          },
+          {
+            "url": "https://firsthandlawns.com/contact-us",
+            "status": 308,
+            "location": "/contact"
+          },
+          {
+            "url": "https://firsthandlawns.com/contact",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/privacy",
+            "status": 308,
+            "location": "/privacy-policy"
+          },
+          {
+            "url": "https://firsthandlawns.com/privacy-policy",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/services/",
+            "status": 308,
+            "location": "/services"
+          },
+          {
+            "url": "https://firsthandlawns.com/services",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/privacy-policy/",
+            "status": 308,
+            "location": "/privacy-policy"
+          },
+          {
+            "url": "https://firsthandlawns.com/privacy-policy",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/where-we-service",
+            "status": 308,
+            "location": "/service-areas"
+          },
+          {
+            "url": "https://firsthandlawns.com/service-areas",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/where-we-service/",
+            "status": 308,
+            "location": "/where-we-service"
+          },
+          {
+            "url": "https://firsthandlawns.com/where-we-service",
+            "status": 308,
+            "location": "/service-areas"
+          },
+          {
+            "url": "https://firsthandlawns.com/service-areas",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/services/landscaping",
+            "status": 308,
+            "location": "/services/landscape-design"
+          },
+          {
+            "url": "https://firsthandlawns.com/services/landscape-design",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/services/landscaping/",
+            "status": 308,
+            "location": "/services/landscaping"
+          },
+          {
+            "url": "https://firsthandlawns.com/services/landscaping",
+            "status": 308,
+            "location": "/services/landscape-design"
+          },
+          {
+            "url": "https://firsthandlawns.com/services/landscape-design",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/services/lawn-care",
+            "status": 308,
+            "location": "/services/lawn-maintenance"
+          },
+          {
+            "url": "https://firsthandlawns.com/services/lawn-maintenance",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "https://firsthandlawns.com/services/lawn-care/",
+            "status": 308,
+            "location": "/services/lawn-care"
+          },
+          {
+            "url": "https://firsthandlawns.com/services/lawn-care",
+            "status": 308,
+            "location": "/services/lawn-maintenance"
+          },
+          {
+            "url": "https://firsthandlawns.com/services/lawn-maintenance",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "http://www.firsthandlawns.com/",
+            "status": 308,
+            "location": "https://www.firsthandlawns.com/"
+          },
+          {
+            "url": "https://www.firsthandlawns.com/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      },
+      {
+        "chain": [
+          {
+            "url": "http://firsthandlawns.com/",
+            "status": 308,
+            "location": "https://firsthandlawns.com/"
+          },
+          {
+            "url": "https://firsthandlawns.com/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "finalStatus": 200
+      }
+    ]
+  },
+  "googleActions": {
+    "sitemap": "Sitemap submitted successfully; table status Success, 42 discovered pages",
+    "priorityRequests": [
+      {
+        "url": "https://firsthandlawns.com/services/sod-installation",
+        "before": "Crawled - currently not indexed; August 20 crawl; old vercel.app canonical",
+        "result": "Indexing requested"
+      },
+      {
+        "url": "https://firsthandlawns.com/services/hardscape-installation",
+        "before": "Crawled - currently not indexed; July 9 crawl",
+        "result": "Indexing requested"
+      },
+      {
+        "url": "https://firsthandlawns.com/blog",
+        "before": "Crawled - currently not indexed; June 21 crawl; old vercel.app canonical",
+        "result": "Indexing requested"
+      },
+      {
+        "url": "https://firsthandlawns.com/blog/bamboo-removal-windermere-hoa-approved",
+        "before": "Discovered - currently not indexed on canonical apex URL",
+        "result": "Indexing requested"
+      },
+      {
+        "url": "https://firsthandlawns.com/blog/hurricane-prep-central-florida-landscape-checklist",
+        "before": "Discovered - currently not indexed on canonical apex URL",
+        "result": "Indexing requested"
+      },
+      {
+        "url": "https://firsthandlawns.com/pergolas",
+        "before": "URL is unknown to Google",
+        "result": "Indexing requested"
+      }
+    ],
+    "alreadyIndexed": [
+      "https://firsthandlawns.com/outdoor-living",
+      "https://firsthandlawns.com/artificial-turf"
+    ]
+  },
+  "checks": {
+    "lint": "PASS",
+    "typescriptViaProductionBuild": "PASS",
+    "regressionTests": 15,
+    "allPassed": true
+  },
+  "remaining": "Google must crawl/process these requests; no promise that all requested pages will be indexed or that aggregate exclusions will disappear."
+}
